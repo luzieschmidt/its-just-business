@@ -2440,3 +2440,128 @@ document.querySelector('[data-tab="city"]')
 
 restoreDiceControls();
 initializeWebsite();
+
+const arCategories = [
+    {
+        name: "Characters",
+        icon: "♟",
+        description: "Bring your character to life.",
+        experiences: [
+            {
+                name: "Yegor Khomyakov",
+                subtitle: "The Bodyguard",
+                image: "",
+                url: "https://player.artivive.com/artworks/6b16782dda91f80be6e5e6a3"
+            }
+        ]
+    },
+    {
+        name: "Heists",
+        icon: "＄",
+        description: "Watch the action unfold.",
+        experiences: []
+    },
+    {
+        name: "Businesses",
+        icon: "▥",
+        description: "Explore your business empire.",
+        experiences: []
+    },
+    {
+        name: "Pets",
+        icon: "♡",
+        description: "Meet your companions.",
+        experiences: []
+    },
+    {
+        name: "Special Events",
+        icon: "ϟ",
+        description: "Discover unexpected moments.",
+        experiences: [
+            {
+                name: "AR Experience 01",
+                subtitle: "Scan your card",
+                image: "",
+                url: "https://player.artivive.com/artworks/6ac2bbeac7dc945314d8038c"
+            }
+        ]
+    }
+];
+
+function renderARCategories() {
+
+    const container = document.getElementById("ar-categories");
+
+    if (!container) return;
+
+    container.innerHTML = arCategories.map((category, index) => `
+        <div class="ar-category ${index === 0 ? "open" : ""}">
+
+            <button
+                type="button"
+                class="ar-category-header"
+                aria-expanded="${index === 0}"
+                onclick="toggleARCategory(this)">
+
+                <span class="ar-category-icon">
+                    ${category.icon}
+                </span>
+
+                <div class="ar-category-title">
+                    <h3>${category.name}</h3>
+                    <p>${category.description}</p>
+                </div>
+
+                <span class="ar-chevron">⌄</span>
+
+            </button>
+
+            <div class="ar-category-content">
+
+                ${category.experiences.length === 0
+                    ? `<p class="ar-coming-soon">
+                        Coming soon
+                       </p>`
+                    : category.experiences.map(experience => `
+                        <div class="ar-experience">
+
+                            ${experience.image
+                                ? `<img
+                                    src="${experience.image}"
+                                    alt="${experience.name}"
+                                    class="ar-experience-image">`
+                                : ""}
+
+                            <div class="ar-experience-info">
+                                <h4>${experience.name}</h4>
+                                <p>${experience.subtitle}</p>
+                            </div>
+
+                            <a
+                                href="${experience.url}"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="ar-scan-button">
+                                Scan
+                            </a>
+
+                        </div>
+                    `).join("")
+                }
+
+            </div>
+        </div>
+    `).join("");
+}
+
+function toggleARCategory(button) {
+    const isOpen = button.parentElement.classList.toggle("open");
+    button.setAttribute("aria-expanded", isOpen);
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", renderARCategories);
+} else {
+    renderARCategories();
+}
+

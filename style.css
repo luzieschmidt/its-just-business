@@ -3838,3 +3838,253 @@ nav {
     }
 
 }
+
+/* AUGMENTED REALITY PAGE */
+
+.ar-page {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px 20px 100px;
+    color: #f5f3ed;
+}
+
+.ar-header {
+    margin-bottom: 24px;
+}
+
+.ar-eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #b8c4b4;
+    font-weight: 600;
+}
+
+.ar-header h1 {
+    font-size: 36px;
+    margin: 8px 0;
+    font-weight: 800;
+}
+
+.ar-header p {
+    color: #b8c4b4;
+}
+
+.ar-scanner {
+    border: 1px dashed #82917d;
+    border-radius: 16px;
+    background: #263229;
+    text-align: center;
+    padding: 25px 15px;
+    margin-bottom: 24px;
+}
+
+.ar-scan-icon {
+    display: block;
+    font-size: 60px;
+    color: #d6bd85;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.ar-scanner h3 {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.ar-scanner p {
+    color: #b8c4b4;
+    font-size: 13px;
+}
+
+/* CATEGORY SECTIONS */
+
+.ar-category {
+    background: #303c31;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.ar-category-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 18px;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    text-align: left;
+    font-family: inherit;
+}
+
+.ar-category-icon {
+    font-size: 25px;
+    width: 32px;
+    text-align: center;
+}
+
+.ar-category-title {
+    flex: 1;
+}
+
+.ar-category-title h3 {
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+.ar-category-title p {
+    font-size: 12px;
+    color: #b8c4b4;
+    margin: 0;
+}
+
+.ar-chevron {
+    font-size: 18px;
+    transition: transform 0.2s;
+}
+
+.ar-category.open .ar-chevron {
+    transform: rotate(180deg);
+}
+
+.ar-category-content {
+    display: none;
+    padding: 0 15px 15px;
+}
+
+.ar-category.open .ar-category-content {
+    display: block;
+}
+
+/* INDIVIDUAL AR EXPERIENCES */
+
+.ar-experience {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid #4b584b;
+}
+
+.ar-experience-image {
+    width: 48px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.ar-experience-info {
+    flex: 1;
+}
+
+.ar-experience-info h4 {
+    font-size: 14px;
+    margin: 0 0 5px;
+}
+
+.ar-experience-info p {
+    font-size: 12px;
+    color: #b8c4b4;
+    margin: 0;
+}
+
+.ar-scan-button {
+    background: #d6bd85;
+    color: #202820;
+    border-radius: 8px;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ar-scan-button:hover {
+    background: #e5ce9d;
+}
+
+.ar-coming-soon {
+    color: #b8c4b4;
+    font-size: 12px;
+    padding: 10px 0;
+}
+
+.ar-footer {
+    text-align: center;
+    font-size: 11px;
+    color: #899786;
+    margin-top: 30px;
+}
+/* AR COLOR CORRECTIONS */
+
+.ar-page {
+    color: #19243a;
+}
+
+.ar-header h1 {
+    color: #19243a;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.ar-header p,
+.ar-eyebrow {
+    color: #19243a;
+}
+
+.ar-scanner {
+    background: #19243a;
+    border: 1px solid #19243a;
+}
+
+.ar-scanner h3 {
+    color: #ffffff;
+}
+
+.ar-scanner p {
+    color: #e8e4dc;
+}
+
+.ar-scan-icon {
+    color: #ffffff;
+}
+
+.ar-category {
+    background: #fffaf2;
+    border: 2px solid #19243a;
+}
+
+.ar-category-header {
+    color: #19243a;
+}
+
+.ar-category-title p {
+    color: #596273;
+}
+
+.ar-experience-info h4 {
+    color: #19243a;
+}
+
+.ar-experience-info p,
+.ar-coming-soon {
+    color: #596273;
+}
+
+.ar-experience {
+    border-top: 1px solid #d4d4d4;
+}
+
+.ar-scan-button {
+    background: #19243a;
+    color: #ffffff;
+}
+
+.ar-scan-button:hover {
+    background: #34445f;
+}
+
+.ar-footer {
+    color: #596273;
+}
