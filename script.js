@@ -1,7 +1,7 @@
 
 /* IT'S JUST BUSINESS — PALM CITY */
 
-const STARTING_CASH = 2000;
+const STARTING_CASH = 5000;
 const WIN_TARGET = 10;
 const MAX_CRED = 13;
 const MAX_HEAT = 5;
@@ -1169,9 +1169,23 @@ function render() {
 
     $("player").textContent = state.character;
 
+ const currentSpace = boardPath[getBoardPosition()];
+
+if (currentSpace.type === "start") {
+
+    $("location").textContent = "You are on START";
+
+} else if (currentSpace.district !== undefined) {
+
     $("location").textContent =
-        "Current district: " +
-        districts[state.district].name;
+        "You are in " + districts[currentSpace.district].name;
+
+} else {
+
+    $("location").textContent =
+        "You are on " + currentSpace.name;
+
+}
 
     renderMoney();
     renderDashboardCards();
@@ -1241,8 +1255,6 @@ function initializeWebsite() {
     }
 
 }
-
-initializeWebsite();
 
 /* =========================================
    INTERACTIVE PALM CITY BOARD
@@ -2427,3 +2439,4 @@ document.querySelector('[data-tab="city"]')
     .addEventListener("click", restoreDiceControls);
 
 restoreDiceControls();
+initializeWebsite();
