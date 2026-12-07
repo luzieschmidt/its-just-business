@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>It's Just Business</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
 <body>
@@ -74,12 +75,11 @@
         <section id="game" hidden>
 
             <nav>
-                <button class="active" data-tab="dashboard">Dashboard</button>
-                <button data-tab="city">Palm City</button>
-                <button data-tab="petshop">Pet Shop</button>
-               <button data-tab="ar">AR</button>
-            </a>
-            </nav>
+    <button class="active" data-tab="dashboard">Dashboard</button>
+    <button data-tab="city">Palm City</button>
+    <button data-tab="petshop">Pet Shop</button>
+    <button data-tab="ar">AR</button>
+</nav>
 
             <!-- PLAYER DASHBOARD -->
 
@@ -394,12 +394,10 @@
 
         </div>
 
-            <button class="reset" id="reset">Reset player</button>
-
-        </section>
+    
 
 <div id="ar" class="tab ar-page" hidden>
-    
+
         <div class="ar-header">
             <p class="ar-eyebrow">IT'S JUST BUSINESS</p>
             <h1>Palm City AR</h1>
@@ -407,7 +405,9 @@
         </div>
 
         <div class="ar-scanner">
-            <span class="ar-scan-icon">⌖</span>
+            <span class="ar-scan-icon">
+    <i data-lucide="scan-line"></i>
+</span>
             <h3>Bring Palm City to Life</h3>
             <p>Select an experience and scan your card.</p>
         </div>
@@ -419,6 +419,9 @@
         </p>
 
         </div>
+        <button class="reset" id="reset">Reset player</button>
+
+</section>
     </main>
 
     <!-- DISTRICT CINEMATIC -->

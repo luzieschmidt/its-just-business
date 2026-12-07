@@ -2504,8 +2504,8 @@ function renderARCategories() {
                 onclick="toggleARCategory(this)">
 
                 <span class="ar-category-icon">
-                    ${category.icon}
-                </span>
+    <i data-lucide="${category.icon}"></i>
+</span>
 
                 <div class="ar-category-title">
                     <h3>${category.name}</h3>
@@ -2547,6 +2547,7 @@ function renderARCategories() {
 
                         </div>
                     `).join("")
+                   
                 }
 
             </div>

@@ -4088,3 +4088,152 @@ nav {
 .ar-footer {
     color: #596273;
 }
+
+/* FINAL AR DESIGN */
+
+.ar-page {
+    background: #202820;
+    color: #ffffff;
+    border-radius: 20px;
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 24px 20px;
+    box-sizing: border-box;
+}
+
+.ar-page[hidden] {
+    display: none;
+}
+
+.ar-header {
+    margin-bottom: 20px;
+}
+
+.ar-header h1 {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.ar-header p {
+    color: #b8c4b4;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.ar-header .ar-eyebrow {
+    color: #b8c4b4;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 400;
+}
+
+.ar-scanner {
+    background: #263229;
+    border: 1.5px dashed #82917d;
+    border-radius: 16px;
+    padding: 24px 15px;
+    margin-bottom: 16px;
+}
+
+.ar-scanner h3 {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.ar-scanner p {
+    color: #b8c4b4;
+    font-size: 14px;
+}
+
+.ar-scan-icon {
+    color: #d6bd85;
+    font-size: 42px;
+}
+
+.ar-category {
+    background: #303c31;
+    border: none;
+    border-radius: 16px;
+    margin-bottom: 12px;
+    box-shadow: none;
+}
+
+.ar-category-header {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    color: #ffffff;
+    padding: 18px 15px;
+    text-transform: none;
+}
+
+.ar-category-title h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.ar-category-title p {
+    color: #b8c4b4;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.ar-category-icon {
+    color: #d6bd85;
+    font-size: 24px;
+}
+
+.ar-chevron {
+    color: #b8c4b4;
+}
+
+.ar-experience {
+    border-top: 1px solid #4b584b;
+    padding: 16px 0 8px;
+}
+
+.ar-experience-info h4 {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.ar-experience-info p,
+.ar-coming-soon {
+    color: #b8c4b4;
+    font-size: 13px;
+}
+
+.ar-scan-button {
+    background: #d6bd85;
+    color: #202820;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-weight: 500;
+}
+
+.ar-scan-button:hover {
+    background: #e5ce9d;
+    color: #202820;
+}
+
+.ar-footer {
+    color: #b8c4b4;
+    font-size: 11px;
+    margin-top: 20px;
+}
+.ar-scan-icon svg {
+    width: 44px;
+    height: 44px;
+    stroke-width: 1.8;
+}
+
+.ar-category-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke-width: 1.8;
+}
