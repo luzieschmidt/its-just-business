@@ -1,0 +1,3840 @@
+
+/* =========================================
+   IT'S JUST BUSINESS
+   PALM CITY — MIAMI / LOS ANGELES THEME
+========================================= */
+
+:root {
+    --navy: #19263e;
+    --cream: #fff3df;
+    --paper: #fffdf7;
+    --coral: #f7a58f;
+    --pink: #e994bd;
+    --yellow: #ffda8c;
+    --teal: #3c9fa9;
+    --mint: #cce5d6;
+
+    --burgundy: #792342;
+    --burgundy-dark: #621a36;
+    --burgundy-light: #ead6df;
+
+    --muted: #68717b;
+    --shadow: 4px 4px 0 #19263e;
+}
+
+
+/* =========================================
+   GENERAL WEBSITE
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #f9d7df 0%,
+            transparent 45%
+        ),
+        linear-gradient(
+            180deg,
+            #fff3df 0%,
+            #fff9ee 55%,
+            #e1f0eb 100%
+        );
+
+    background-attachment: fixed;
+
+    color: var(--navy);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    min-height: 100vh;
+}
+
+header,
+main {
+    max-width: 1150px;
+    margin: auto;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: -0.8px;
+}
+
+h3 {
+    font-weight: 800;
+}
+
+p {
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   MIAMI SUNSET HEADER
+========================================= */
+
+header {
+    position: relative;
+    isolation: isolate;
+
+    margin: 24px auto 0;
+    padding: 38px 40px;
+
+    background:
+        linear-gradient(
+            155deg,
+            #e994bd 0%,
+            #f7a58f 48%,
+            #ffda8c 100%
+        );
+
+    border: 2px solid var(--navy);
+    border-radius: 22px;
+
+    box-shadow: var(--shadow);
+
+    overflow: hidden;
+}
+
+/* Sunset */
+
+header::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 230px;
+    height: 230px;
+
+    right: 6%;
+    bottom: -65px;
+
+    border-radius: 50%;
+
+    background: #ffe6a5;
+    opacity: 0.9;
+}
+
+/* Ocean-inspired stripes */
+
+header::after {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    bottom: 0;
+    right: 0;
+
+    width: 48%;
+    height: 45px;
+
+    background: repeating-linear-gradient(
+        180deg,
+        #3c9fa9 0px,
+        #3c9fa9 5px,
+        #8acbd0 5px,
+        #8acbd0 9px
+    );
+
+    opacity: 0.75;
+}
+
+header span,
+small {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+    color: var(--navy);
+}
+
+header h1 {
+    position: relative;
+
+    font-family:
+        Impact,
+        "Arial Black",
+        Arial,
+        sans-serif;
+
+    font-size: clamp(52px, 9vw, 105px);
+
+    font-weight: 900;
+    font-style: italic;
+
+    line-height: 0.88;
+    letter-spacing: -2px;
+
+    color: var(--navy);
+
+    margin: 22px 0;
+
+    text-shadow:
+        2px 2px 0 #fff3df,
+        4px 4px 0 #fff3df;
+}
+
+header p {
+    position: relative;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    margin: 12px 0 0;
+}
+
+
+/* =========================================
+   BUTTONS AND INPUTS
+========================================= */
+
+button,
+input,
+select {
+    font: inherit;
+
+    padding: 12px 18px;
+
+    border: 1.5px solid var(--navy);
+    border-radius: 9px;
+
+    background: var(--paper);
+    color: var(--navy);
+
+    font-weight: 700;
+}
+
+button {
+    cursor: pointer;
+
+    transition:
+        background 0.18s ease,
+        transform 0.18s ease,
+        box-shadow 0.18s ease;
+}
+
+button:hover:not(:disabled) {
+    background: var(--yellow);
+
+    transform: translateY(-2px);
+
+    box-shadow: 2px 3px 0 var(--navy);
+}
+
+button:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+button:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--teal);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+
+    border-bottom: 2px solid var(--navy);
+}
+
+nav button {
+    flex: 1;
+
+    background: var(--paper);
+
+    text-transform: uppercase;
+
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+
+    box-shadow: 2px 2px 0 var(--navy);
+}
+
+nav button.active {
+    background: var(--navy);
+    color: var(--cream);
+}
+
+nav button.active:hover {
+    background: var(--navy);
+    color: var(--cream);
+}
+
+
+/* =========================================
+   CHARACTER SELECTION
+========================================= */
+
+#setup {
+    text-align: center;
+
+    padding: 30px;
+
+    background: var(--paper);
+
+    border: 2px solid var(--navy);
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+}
+
+#setup h2 {
+    font-size: 32px;
+    text-transform: uppercase;
+    font-style: italic;
+}
+
+#setup select {
+    width: min(100%, 420px);
+
+    margin-bottom: 20px;
+
+    background: var(--cream);
+}
+
+.character-preview {
+    width: min(260px, 80%);
+
+    margin: 10px auto 25px;
+}
+
+.character-preview img {
+    display: block;
+
+    width: 100%;
+
+    border-radius: 12px;
+
+    filter: drop-shadow(
+        4px 6px 0 rgba(25, 38, 62, 0.12)
+    );
+}
+
+#start {
+    background: var(--teal);
+    color: var(--navy);
+
+    font-size: 17px;
+    font-weight: 900;
+
+    padding: 16px 32px;
+
+    text-transform: uppercase;
+
+    box-shadow: var(--shadow);
+}
+
+#start:hover {
+    background: var(--yellow);
+}
+
+
+/* =========================================
+   PLAYER INFORMATION
+========================================= */
+
+.player-info {
+    margin-bottom: 22px;
+}
+
+.player-info h2 {
+    font-size: clamp(24px, 4vw, 36px);
+
+    font-weight: 900;
+    font-style: italic;
+
+    margin-bottom: 5px;
+}
+
+.player-info p {
+    margin-top: 0;
+
+    color: var(--muted);
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   ORIGINAL PLAYER DASHBOARD
+========================================= */
+
+.player-dashboard {
+    background: #ffffff;
+
+    color: var(--burgundy);
+
+    border: 10px solid var(--burgundy);
+    border-radius: 22px;
+
+    padding: 26px;
+
+    margin-bottom: 28px;
+
+    box-shadow: 5px 5px 0 #d5a7b8;
+}
+
+.dashboard-heading {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: baseline;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    border-bottom: 4px solid var(--burgundy);
+
+    padding-bottom: 10px;
+    margin-bottom: 24px;
+}
+
+.dashboard-heading h2 {
+    font-size: clamp(20px, 3.5vw, 38px);
+
+    font-weight: 900;
+    font-style: italic;
+
+    letter-spacing: -1px;
+
+    margin: 0;
+}
+
+.dashboard-heading span {
+    font-size: clamp(10px, 2vw, 20px);
+
+    font-weight: 700;
+}
+
+
+/* =========================================
+   DASHBOARD CARD SLOTS
+========================================= */
+
+.dashboard-cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+    max-width: 780px;
+
+    margin: 0 auto 25px;
+}
+
+.card-column {
+    min-width: 0;
+    text-align: center;
+}
+
+.card-column h3 {
+    font-size: clamp(11px, 2.4vw, 22px);
+
+    font-weight: 900;
+
+    margin: 0 0 12px;
+}
+
+.card-slot {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 5 / 7;
+
+    background: #f5eaf0;
+
+    border: 2px dashed var(--burgundy);
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+}
+
+.card-slot img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.card-slot:has(img:not([hidden])) {
+    border: none;
+    background: transparent;
+}
+
+.empty-card {
+    color: var(--burgundy);
+
+    font-size: clamp(10px, 1.8vw, 17px);
+
+    font-weight: 700;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    padding: 8px;
+}
+
+.mission-slot {
+    cursor: pointer;
+}
+
+.mission-slot:hover:not(:disabled) {
+    background: transparent;
+
+    box-shadow: none;
+
+    transform: translateY(-4px);
+}
+
+.card-hint {
+    font-size: 11px;
+
+    margin: 8px 0 0;
+
+    opacity: 0.8;
+}
+
+
+/* =========================================
+   STREET CRED TRACKER
+========================================= */
+
+.tracker {
+    margin-top: 24px;
+}
+
+.tracker-heading {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 8px;
+
+    margin-bottom: 10px;
+}
+
+.tracker-heading h3 {
+    font-size: clamp(16px, 2.5vw, 24px);
+
+    margin: 0;
+
+    font-weight: 900;
+}
+
+.tracker-heading span {
+    font-size: clamp(10px, 1.5vw, 14px);
+
+    font-weight: 700;
+}
+
+.tracker-controls {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.tracker-controls button {
+    background: var(--burgundy);
+    color: white;
+
+    border: none;
+
+    padding: 5px 12px;
+}
+
+.tracker-controls button:hover {
+    background: var(--burgundy-dark);
+    color: white;
+}
+
+.street-track {
+    display: grid;
+
+    grid-template-columns:
+        repeat(13, minmax(0, 1fr));
+
+    gap: 5px;
+}
+
+.street-number {
+    background: var(--burgundy-light);
+
+    color: var(--burgundy);
+
+    border: 1px solid var(--burgundy);
+
+    border-radius: 5px;
+
+    padding: 12px 0;
+
+    font-size: clamp(10px, 2vw, 22px);
+
+    font-weight: 900;
+}
+
+.street-number.filled {
+    background: var(--burgundy);
+    color: white;
+}
+
+.street-number.current {
+    outline: 3px solid #e6b34f;
+    outline-offset: -3px;
+}
+
+.street-number:hover:not(:disabled) {
+    background: var(--burgundy);
+    color: white;
+    box-shadow: none;
+}
+
+
+/* =========================================
+   HEAT TRACKER
+========================================= */
+
+.heat-track {
+    display: grid;
+
+    grid-template-columns:
+        repeat(6, minmax(0, 1fr));
+
+    gap: 8px;
+}
+
+.heat-number {
+    color: var(--navy);
+
+    border: 3px solid transparent;
+
+    border-radius: 8px;
+
+    padding: 12px 0;
+
+    font-size: clamp(15px, 2.5vw, 24px);
+
+    font-weight: 900;
+}
+
+.heat-number:last-child {
+    color: white;
+}
+
+.heat-number:hover:not(:disabled) {
+    filter: brightness(0.95);
+    box-shadow: none;
+}
+
+.heat-number.current {
+    border-color: var(--burgundy);
+
+    box-shadow:
+        0 0 0 2px white inset;
+}
+
+.raid-warning,
+.win-message {
+    margin-top: 15px;
+
+    padding: 14px;
+
+    font-weight: 900;
+
+    text-align: center;
+
+    border-radius: 8px;
+}
+
+.raid-warning {
+    background: var(--burgundy);
+    color: white;
+}
+
+.win-message {
+    background: var(--yellow);
+    color: var(--navy);
+
+    border: 2px solid var(--navy);
+}
+
+
+/* =========================================
+   CASH PANEL
+========================================= */
+
+.cash-panel {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    background: var(--mint);
+
+    border: 2px solid var(--navy);
+    border-radius: 14px;
+
+    padding: 22px;
+
+    margin-bottom: 28px;
+
+    box-shadow: var(--shadow);
+}
+
+.cash-panel span {
+    display: block;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+.cash-panel strong {
+    display: block;
+
+    font-size: 42px;
+
+    color: var(--navy);
+
+    font-weight: 900;
+
+    margin-top: 6px;
+}
+
+.cash-controls {
+    display: flex;
+
+    gap: 8px;
+}
+
+.cash-controls button {
+    background: var(--paper);
+}
+
+
+/* =========================================
+   GENERAL PANELS AND BUSINESS CARDS
+========================================= */
+
+.tiles {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(160px, 1fr));
+
+    gap: 15px;
+}
+
+article,
+.tile {
+    background: var(--paper);
+
+    border: 1.5px solid var(--navy);
+    border-radius: 13px;
+
+    padding: 18px;
+
+    margin-bottom: 10px;
+
+    box-shadow: 3px 3px 0 rgba(25, 38, 62, 0.15);
+}
+
+.tile {
+    transition: transform 0.2s ease;
+}
+
+.tile:hover {
+    transform: translateY(-3px);
+}
+
+.tile img {
+    width: 100%;
+    height: 190px;
+
+    object-fit: contain;
+}
+
+.tile h3 {
+    margin: 12px 0 6px;
+
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.tile p {
+    color: var(--muted);
+
+    font-size: 14px;
+}
+
+.tile button {
+    width: 100%;
+
+    background: var(--mint);
+}
+
+#owned article {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   PALM CITY DISTRICT BUTTONS
+========================================= */
+
+#districts {
+    margin-bottom: 30px;
+}
+
+#districts button {
+    min-height: 105px;
+
+    border: 2px solid var(--navy) !important;
+
+    font-size: 20px;
+    font-weight: 900;
+    font-style: italic;
+
+    text-transform: uppercase;
+
+    box-shadow: var(--shadow);
+}
+
+/* Southside */
+
+#districts button:nth-child(1) {
+    background: #cce5d6;
+}
+
+/* Harbor */
+
+#districts button:nth-child(2) {
+    background: #8fd2d9;
+}
+
+/* The Canals */
+
+#districts button:nth-child(3) {
+    background: #f3b8c9;
+}
+
+/* Neon Strip */
+
+#districts button:nth-child(4) {
+    background: #e5a6ce;
+}
+
+/* Downtown */
+
+#districts button:nth-child(5) {
+    background: #ffe0a4;
+}
+
+/* Sunset Hills */
+
+#districts button:nth-child(6) {
+    background: #f7b5a4;
+}
+
+#districts button:hover {
+    filter: brightness(1.04);
+
+    transform: translateY(-4px);
+
+    box-shadow: 5px 7px 0 var(--navy);
+}
+
+
+/* =========================================
+   GAME CARD DECKS
+========================================= */
+
+#decks button {
+    min-height: 100px;
+
+    font-size: 18px;
+
+    font-weight: 900;
+    font-style: italic;
+
+    text-transform: uppercase;
+
+    box-shadow: var(--shadow);
+}
+
+#decks button:nth-child(1) {
+    background: #f6b9c9;
+}
+
+#decks button:nth-child(2) {
+    background: #ffcf88;
+}
+
+#decks button:nth-child(3) {
+    background: #b5d9dc;
+}
+
+#decks button:nth-child(4) {
+    background: #b7c8e4;
+}
+
+#decks button:nth-child(5) {
+    background: #d4c2e5;
+}
+
+#decks button:nth-child(6) {
+    background: #cce5d6;
+}
+
+#drawn {
+    margin-top: 24px;
+
+    background: var(--paper);
+
+    border-left: 6px solid var(--teal);
+
+    padding: 25px;
+
+    font-size: 17px;
+
+    line-height: 1.5;
+}
+
+#secret {
+    background: #f5eaf0;
+
+    color: var(--burgundy);
+
+    border: 1.5px solid var(--burgundy);
+    border-radius: 10px;
+
+    padding: 20px;
+
+    font-weight: 700;
+}
+
+#mission,
+#completeMission {
+    background: var(--burgundy);
+    color: white;
+
+    border-color: var(--burgundy);
+
+    margin: 5px 5px 5px 0;
+}
+
+
+/* =========================================
+   PET SHOP
+========================================= */
+
+.pet-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+
+    gap: 18px;
+}
+
+.pet-item {
+    text-align: center;
+
+    padding: 14px;
+
+    background: var(--paper);
+}
+
+.pet-item img {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 5 / 7;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+}
+
+.pet-item h3 {
+    margin: 14px 0 5px;
+
+    font-weight: 900;
+}
+
+.pet-item p {
+    font-size: 14px;
+
+    line-height: 1.4;
+
+    color: var(--muted);
+}
+
+.pet-item button {
+    width: 100%;
+
+    background: var(--mint);
+}
+
+#currentPet {
+    margin: 20px 0;
+}
+
+#currentPet article {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    background: #fbe2b7;
+}
+
+
+/* =========================================
+   ACTIVITY LOG
+========================================= */
+
+#log {
+    background: var(--paper);
+
+    border: 1.5px solid var(--navy);
+    border-radius: 12px;
+
+    padding: 12px 20px;
+}
+
+#log p {
+    font-size: 14px;
+
+    color: var(--muted);
+
+    padding-bottom: 10px;
+
+    border-bottom: 1px solid #e7ddd0;
+}
+
+#log p:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+#log:empty::after {
+    content: "Your activity will appear here.";
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 14px;
+
+    padding: 10px 0;
+}
+
+
+/* =========================================
+   RESET BUTTON
+========================================= */
+
+.reset {
+    margin-top: 30px;
+
+    font-size: 12px;
+
+    background: transparent;
+
+    color: var(--muted);
+
+    border-color: #b8b1a6;
+}
+
+
+/* =========================================
+   DISTRICT CINEMATICS
+========================================= */
+
+dialog {
+    width: min(90vw, 750px);
+
+    background: var(--cream);
+
+    color: var(--navy);
+
+    border: 2px solid var(--navy);
+    border-radius: 20px;
+
+    padding: 22px;
+
+    box-shadow: 6px 6px 0 var(--navy);
+}
+
+dialog::backdrop {
+    background: rgba(25, 38, 62, 0.65);
+
+    backdrop-filter: blur(5px);
+}
+
+#cinematic {
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 65px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #e994bd,
+        #ffda8c
+    ) !important;
+
+    border: 2px solid var(--navy);
+    border-radius: 12px;
+
+    text-align: center;
+
+    animation: reveal 0.7s ease;
+}
+
+#cinematic h2 {
+    font-family:
+        Impact,
+        "Arial Black",
+        Arial,
+        sans-serif;
+
+    font-size: clamp(35px, 7vw, 75px);
+
+    font-style: italic;
+    font-weight: 900;
+
+    text-transform: uppercase;
+
+    line-height: 1;
+
+    margin: 15px 0;
+
+    text-shadow: 2px 2px 0 var(--cream);
+}
+
+#cinematic p {
+    font-weight: 700;
+}
+
+#close {
+    margin-bottom: 15px;
+}
+
+video {
+    width: 100%;
+
+    margin: 12px 0;
+
+    border-radius: 10px;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================
+   TABLET VERSION
+========================================= */
+
+@media (max-width: 1200px) {
+
+    header {
+        margin: 20px 25px 0;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE VERSION
+========================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        margin: 12px 12px 0;
+
+        padding: 25px 20px;
+
+        border-radius: 15px;
+    }
+
+    header h1 {
+        font-size: 58px;
+
+        letter-spacing: -1px;
+    }
+
+    header span {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+    }
+
+    header p {
+        font-size: 13px;
+    }
+
+    header::before {
+        width: 160px;
+        height: 160px;
+
+        right: -20px;
+    }
+
+    main {
+        padding: 18px 12px;
+    }
+
+    nav {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+    nav button {
+        padding: 12px 8px;
+
+        font-size: 12px;
+    }
+
+    #setup {
+        padding: 20px;
+    }
+
+    #setup h2 {
+        font-size: 24px;
+    }
+
+    .player-dashboard {
+        padding: 12px;
+
+        border-width: 6px;
+        border-radius: 15px;
+    }
+
+    .dashboard-heading {
+        margin-bottom: 18px;
+
+        border-bottom-width: 3px;
+    }
+
+    .dashboard-cards {
+        gap: 8px;
+
+        margin-bottom: 12px;
+    }
+
+    .card-column h3 {
+        font-size: 10px;
+
+        margin-bottom: 8px;
+    }
+
+    .card-slot {
+        border-radius: 6px;
+    }
+
+    .card-hint {
+        font-size: 9px;
+    }
+
+    .street-track {
+        gap: 2px;
+    }
+
+    .street-number {
+        border-radius: 3px;
+
+        padding: 9px 0;
+    }
+
+    .heat-track {
+        gap: 4px;
+    }
+
+    .tracker-controls {
+        gap: 6px;
+    }
+
+    .tracker-controls button {
+        padding: 3px 8px;
+    }
+
+    .cash-panel {
+        padding: 16px;
+    }
+
+    .cash-panel strong {
+        font-size: 32px;
+    }
+
+    .cash-controls button {
+        font-size: 12px;
+    }
+
+    .tiles,
+    .pet-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 10px;
+    }
+
+    #districts button,
+    #decks button {
+        min-height: 80px;
+
+        font-size: 15px;
+    }
+
+    .tile,
+    .pet-item {
+        padding: 10px;
+    }
+
+    .tile img {
+        height: 130px;
+    }
+
+    .tile h3 {
+        font-size: 16px;
+    }
+
+    .pet-item button,
+    .tile button {
+        font-size: 12px;
+
+        padding: 10px 5px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+/* =========================================
+   UPDATED PALM CITY HEADER
+========================================= */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 35px;
+
+    padding: 30px 40px;
+
+    background: linear-gradient(
+        135deg,
+        #e994bd 0%,
+        #f7a58f 50%,
+        #ffda8c 100%
+    );
+
+    border: 2px solid var(--navy);
+    border-radius: 22px;
+
+    box-shadow: 4px 4px 0 var(--navy);
+}
+
+
+/* REMOVE SUN AND WATER */
+
+header::before,
+header::after {
+    display: none;
+    content: none;
+}
+
+
+/* HEADER TYPOGRAPHY */
+
+.header-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.header-content h1 {
+    font-size: clamp(45px, 7vw, 95px);
+    margin: 22px 0;
+}
+
+.header-content p {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+/* PALM CITY GAME BOARD */
+
+.header-map {
+    flex: 0 0 38%;
+
+    max-width: 420px;
+
+    background: #fff3df;
+
+    border: 2px solid var(--navy);
+    border-radius: 12px;
+
+    padding: 6px;
+
+    box-shadow: 4px 4px 0 var(--navy);
+
+    overflow: hidden;
+}
+
+.header-map img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 6px;
+
+    object-fit: contain;
+}
+
+
+/* MOBILE VERSION */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        padding: 25px 20px;
+
+        gap: 25px;
+    }
+
+    .header-content h1 {
+        font-size: clamp(40px, 10vw, 65px);
+    }
+
+    .header-map {
+        width: 100%;
+        max-width: 100%;
+
+        flex: none;
+    }
+
+    .header-content p {
+        font-size: 14px;
+    }
+
+}
+
+/* =========================================
+   CHARACTER SELECTION WINDOW
+========================================= */
+
+.selection-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(25, 35, 58, 0.45);
+    backdrop-filter: blur(8px);
+
+    overflow-y: auto;
+}
+
+.selection-window {
+    width: 100%;
+    max-width: 560px;
+    max-height: 95vh;
+    overflow-y: auto;
+
+    padding: 28px;
+
+    background: #fff8ec;
+    color: #19233a;
+
+    border: 3px solid #19233a;
+    border-radius: 24px;
+
+    box-shadow: 7px 7px 0 #19233a;
+
+    text-align: center;
+
+    animation: selectionReveal 0.4s ease;
+}
+
+.selection-eyebrow {
+    color: #862347;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.selection-window h2 {
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 900;
+
+    letter-spacing: -1px;
+
+    margin: 12px 0 6px;
+}
+
+.selection-window p {
+    font-size: 14px;
+    color: #655c60;
+    margin: 8px 0;
+}
+
+
+/* CHARACTER CAROUSEL */
+
+.character-carousel {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 16px;
+
+    margin: 22px 0 16px;
+}
+
+.character-preview {
+    width: 240px;
+    max-width: 65%;
+
+    aspect-ratio: 5 / 7;
+
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 4px 5px 0 #19233a;
+}
+
+.character-preview img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* LEFT AND RIGHT ARROWS */
+
+#setup .carousel-arrow {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    background: #f6c9ac;
+    color: #19233a;
+
+    border: 2px solid #19233a;
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    box-shadow: 2px 3px 0 #19233a;
+
+    cursor: pointer;
+}
+
+#setup .carousel-arrow:hover {
+    background: #f1a0b7;
+
+    transform: translateY(-2px);
+}
+
+
+/* CHARACTER NAME */
+
+#characterName {
+    font-size: 18px;
+    font-weight: 800;
+
+    color: #19233a;
+
+    margin: 14px 0 5px;
+}
+
+#characterCounter {
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #862347;
+}
+
+
+/* ENTER PALM CITY BUTTON */
+
+#setup #start {
+    display: block;
+
+    width: 100%;
+
+    margin: 22px 0 0;
+    padding: 17px;
+
+    background: #19233a;
+    color: #fff8ec;
+
+    border: 2px solid #19233a;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 900;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+}
+
+#setup #start:hover {
+    background: #862347;
+    color: white;
+}
+
+
+/* OPENING ANIMATION */
+
+@keyframes selectionReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .selection-window {
+        padding: 20px 14px;
+    }
+
+    .character-carousel {
+        gap: 10px;
+    }
+
+    .character-preview {
+        width: 210px;
+    }
+
+    #setup .carousel-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 16px;
+    }
+
+}
+
+
+/* ========================================
+   INTERACTIVE MONEY DASHBOARD
+======================================== */
+
+.cash-panel {
+    background: #cce4d5;
+    border: 2px solid #19243b;
+    border-radius: 18px;
+    box-shadow: 5px 5px 0 #19243b;
+    padding: 24px;
+    margin: 24px 0 32px;
+}
+
+.cash-heading {
+    margin-bottom: 30px;
+}
+
+.cash-heading span {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #19243b;
+}
+
+.cash-heading strong {
+    display: block;
+    font-size: 48px;
+    font-weight: 900;
+    color: #19243b;
+    margin-top: 8px;
+}
+
+.money-stacks {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.money-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+.money-stack img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    box-shadow:
+        0 2px 0 #fff5df,
+        0 3px 0 #19243b,
+        0 5px 0 #fff5df,
+        0 6px 0 #19243b,
+        0 8px 0 #fff5df,
+        0 9px 0 #19243b;
+    transition: transform 0.2s ease;
+}
+
+.money-stack img:hover {
+    transform: translateY(-5px);
+}
+
+.money-controls {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.money-controls button {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 3px;
+    font-size: 11px;
+    font-weight: 800;
+    white-space: nowrap;
+    border: 1.5px solid #19243b;
+    border-radius: 7px;
+    box-shadow: 2px 2px 0 #19243b;
+}
+
+.money-minus {
+    background: #f9e0df;
+    color: #19243b;
+}
+
+.money-plus {
+    background: #fdf8e9;
+    color: #19243b;
+}
+
+.money-minus:hover {
+    background: #ef9d9d;
+}
+
+.money-plus:hover {
+    background: #8ecbaa;
+}
+
+.money-controls button:active {
+    transform: translate(2px, 2px);
+    box-shadow: none;
+}
+
+.money-controls button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .money-stacks {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 28px 18px;
+    }
+
+    .money-controls button {
+        font-size: 13px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .money-stacks {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cash-panel {
+        padding: 18px;
+    }
+
+    .cash-heading strong {
+        font-size: 38px;
+    }
+
+}
+
+/* ==========================================
+   BUSINESS CARDS
+========================================== */
+
+#businesses {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.business-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.business-card-flip {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.business-card-flip:hover {
+    background: transparent;
+    transform: translateY(-4px);
+}
+
+.business-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2.5 / 3.5;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.business-item h3 {
+    margin: 8px 0 0;
+    text-align: center;
+}
+
+.business-item p {
+    margin: 0;
+    text-align: center;
+}
+
+.business-item > button:not(.business-card-flip) {
+    width: 100%;
+}
+
+
+/* ==========================================
+   OWNED BUSINESSES
+========================================== */
+
+#owned {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill, minmax(140px, 1fr)
+    );
+    gap: 16px;
+}
+
+.owned-business-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+.owned-business-card h3 {
+    font-size: 14px;
+    text-align: center;
+    margin: 0;
+}
+
+.owned-business-card p {
+    font-size: 13px;
+    margin: 0;
+}
+
+.owned-business-card > button:not(.business-card-flip) {
+    width: 100%;
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    #businesses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    #owned {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+/* FULL SIZE BUSINESS CARDS */
+
+#businesses {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+#businesses .business-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+#businesses .business-card-flip {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+#businesses .business-card-image {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+    aspect-ratio: auto;
+    border-radius: 8px;
+}
+
+#businesses .business-card-flip:hover {
+    transform: none;
+    background: transparent;
+}
+
+#businesses .business-item > button:not(.business-card-flip) {
+    width: 100%;
+    min-height: 48px;
+    margin: 0;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    #businesses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+/* CHARACTER SELECTION — MAP ONLY */
+
+#setup.selection-overlay {
+    background-color: #ffffff;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.5),
+            rgba(255, 255, 255, 0.5)
+        ),
+        url("assets/colorversion.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* HIDE HEADER DURING CHARACTER SELECTION */
+
+body:has(#setup:not([hidden])) header {
+    display: none !important;
+}
+
+body:has(#setup:not([hidden])) {
+    overflow: hidden;
+}
+/* =========================================
+   INTERACTIVE GAME CARD DECKS
+========================================= */
+
+#decks.deck-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin: 25px 0 40px;
+}
+
+
+/* INDIVIDUAL DECKS */
+
+#decks .deck-button {
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+
+    gap: 14px;
+
+    width: 100%;
+    min-width: 0;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+    border-radius: 12px;
+
+    box-shadow: none;
+
+    cursor: pointer;
+}
+
+#decks .deck-button img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 5 / 7;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow:
+        2px 3px 0 #19263e,
+        4px 6px 0 #fff3df,
+        6px 9px 0 #19263e;
+
+    transition: transform 0.2s ease;
+}
+
+#decks .deck-button span {
+    font-size: 14px;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+
+    color: var(--navy);
+}
+
+#decks .deck-button:hover {
+    background: transparent;
+
+    box-shadow: none;
+
+    transform: translateY(-6px);
+}
+
+#decks .selected-deck img {
+    outline: 3px solid var(--burgundy);
+
+    outline-offset: 5px;
+}
+
+
+/* DRAWN CARD DISPLAY */
+
+#drawn.drawn-card-container {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 18px;
+
+    min-height: 250px;
+
+    padding: 30px;
+
+    margin: 30px 0;
+
+    background: var(--paper);
+
+    border: 2px solid var(--navy);
+
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+
+    text-align: center;
+}
+
+#drawnDeckName {
+    margin: 0;
+
+    text-transform: uppercase;
+
+    font-style: italic;
+
+    font-weight: 900;
+}
+
+#drawnPlaceholder {
+    color: var(--muted);
+
+    font-size: 15px;
+}
+
+
+/* LARGE CARD IMAGE */
+
+#drawnCardImage {
+    display: block;
+
+    width: min(100%, 340px);
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 12px;
+
+    box-shadow: 5px 5px 0
+        rgba(25, 38, 62, 0.2);
+}
+
+
+/* DRAW AGAIN BUTTON */
+
+#drawAgain {
+    width: min(100%, 340px);
+
+    padding: 15px;
+
+    background: var(--navy);
+
+    color: var(--cream);
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+#drawAgain:hover {
+    background: var(--burgundy);
+
+    color: white;
+}
+
+
+/* CARD REVEAL ANIMATION */
+
+.card-reveal {
+    animation: cardReveal 0.35s ease;
+}
+
+@keyframes cardReveal {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(15px)
+            rotateY(45deg)
+            scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            rotateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    #decks.deck-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    #decks.deck-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    #drawn.drawn-card-container {
+        padding: 20px;
+    }
+
+    #decks .deck-button span {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   BLACK MARKET SHOP
+========================================= */
+
+#blackMarketShop {
+    margin: 30px 0;
+    padding: 26px;
+
+    background: #fffdf7;
+
+    border: 2px solid var(--navy);
+    border-radius: 20px;
+
+    box-shadow: var(--shadow);
+
+    scroll-margin-top: 20px;
+}
+
+.market-heading {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+
+    border-bottom: 2px solid var(--navy);
+}
+
+.market-heading h2 {
+    font-size: clamp(28px, 5vw, 42px);
+
+    font-weight: 900;
+    font-style: italic;
+
+    margin: 0;
+}
+
+.market-heading p {
+    color: var(--muted);
+
+    margin: 8px 0 0;
+}
+
+.market-balance {
+    background: var(--mint);
+
+    border: 2px solid var(--navy);
+    border-radius: 10px;
+
+    padding: 14px 20px;
+}
+
+.market-balance span {
+    display: block;
+
+    font-size: 10px;
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+.market-balance strong {
+    display: block;
+
+    font-size: 30px;
+    font-weight: 900;
+
+    margin-top: 5px;
+}
+
+
+/* BLACK MARKET CARD GRID */
+
+#blackMarketItems {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 24px;
+}
+
+.market-item {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.market-item img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    border-radius: 10px;
+
+    object-fit: contain;
+
+    transition: transform 0.2s ease;
+}
+
+.market-item img:hover {
+    transform: translateY(-4px);
+}
+
+.market-item button {
+    width: 100%;
+
+    min-height: 48px;
+
+    background: var(--mint);
+
+    font-size: 15px;
+    font-weight: 800;
+
+    padding: 12px 6px;
+}
+
+.market-item button:hover:not(:disabled) {
+    background: var(--yellow);
+}
+
+#closeMarket {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding: 15px;
+
+    background: var(--navy);
+    color: var(--cream);
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+#closeMarket:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+
+/* =========================================
+   PLAYER BLACK MARKET INVENTORY
+========================================= */
+
+#blackMarketInventory {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    gap: 18px;
+
+    margin-bottom: 35px;
+}
+
+.inventory-card {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    min-width: 0;
+}
+
+.inventory-card img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+.inventory-card button {
+    width: 100%;
+
+    background: var(--burgundy);
+    color: white;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    padding: 10px;
+}
+
+.inventory-card button:hover {
+    background: var(--burgundy-dark);
+    color: white;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    #blackMarketItems {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    #blackMarketInventory {
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    #blackMarketShop {
+        padding: 15px;
+    }
+
+    #blackMarketItems {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+    #blackMarketInventory {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+    .market-balance {
+        width: 100%;
+    }
+
+    .market-item button {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   DASHBOARD — OWNED BUSINESS CARDS
+========================================= */
+
+#owned {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin-bottom: 35px;
+}
+
+
+/* REMOVE OUTER BOX */
+
+#owned article.owned-business-card {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    justify-content: flex-start;
+
+    gap: 10px;
+
+    width: 100%;
+
+    min-width: 0;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
+
+    border-radius: 0;
+
+    box-shadow: none;
+}
+
+
+/* BUSINESS CARD */
+
+#owned .business-card-flip {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    padding: 0;
+
+    margin: 0;
+
+    background: transparent;
+
+    border: none;
+
+    box-shadow: none;
+
+    border-radius: 8px;
+}
+
+#owned .business-card-image {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    max-width: none;
+
+    max-height: none;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+#owned .business-card-flip:hover {
+    background: transparent;
+
+    box-shadow: none;
+
+    transform: translateY(-4px);
+}
+
+
+/* UPGRADE BUTTON */
+
+#owned .owned-business-card > button:not(.business-card-flip) {
+    width: 100%;
+
+    min-height: 45px;
+
+    padding: 12px 6px;
+
+    background: var(--mint);
+
+    color: var(--navy);
+
+    font-size: 14px;
+
+    font-weight: 800;
+
+    border-radius: 8px;
+}
+
+#owned .owned-business-card > button:not(.business-card-flip):hover:not(:disabled) {
+    background: var(--yellow);
+}
+
+
+/* FULLY UPGRADED STATUS */
+
+#owned .owned-business-card > p {
+    width: 100%;
+
+    margin: 0;
+
+    padding: 12px 6px;
+
+    background: var(--burgundy);
+
+    color: white;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    border-radius: 8px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    #owned {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    #owned {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 14px;
+    }
+
+}
+#owned .owned-business-card > p {
+    white-space: pre-line;
+
+    background: var(--burgundy);
+    color: white;
+
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.6;
+
+    text-align: center;
+
+    padding: 12px 8px;
+    border-radius: 8px;
+}
+
+/* =========================================
+   PET SHOP — ALIGNED PURCHASE BUTTONS
+========================================= */
+
+#pets {
+    align-items: stretch;
+}
+
+#pets .pet-item {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    height: 100%;
+    margin: 0;
+}
+
+#pets .pet-item button {
+    margin-top: auto;
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: 12px 8px;
+
+    font-size: 14px;
+    font-weight: 800;
+}
+
+#pets .pet-item p:last-of-type {
+    margin-bottom: 20px;
+}
+
+/* =========================================
+   INTERACTIVE CARD DECKS
+========================================= */
+
+#decks.deck-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: 20px;
+
+    margin: 25px 0 35px;
+}
+
+
+/* INDIVIDUAL CARD STACK */
+
+.interactive-deck {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 14px;
+
+    width: 100%;
+
+    min-width: 0;
+}
+
+
+/* CARD IMAGE */
+
+.deck-card-image {
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 5 / 7;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    box-shadow:
+        2px 3px 0 var(--navy),
+        4px 6px 0 var(--cream),
+        6px 9px 0 var(--navy);
+}
+
+
+/* DRAW CARD BUTTON */
+
+#decks .deck-action {
+    width: 100%;
+
+    min-height: 48px;
+
+    padding: 12px 5px;
+
+    background: var(--mint);
+
+    color: var(--navy);
+
+    border: 1.5px solid var(--navy);
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    font-style: normal;
+
+    text-transform: uppercase;
+
+    box-shadow: none;
+}
+
+#decks .deck-action:hover {
+    background: var(--yellow);
+}
+
+
+/* COMPLETE BUTTON */
+
+#decks .deck-action.complete-action {
+    background: var(--burgundy);
+
+    color: white;
+}
+
+#decks .deck-action.complete-action:hover {
+    background: var(--burgundy-dark);
+
+    color: white;
+}
+
+
+/* CARD REVEAL ANIMATION */
+
+.drawn-face {
+    animation: revealCardFace 0.35s ease;
+}
+
+@keyframes revealCardFace {
+
+    from {
+        opacity: 0.3;
+        transform: rotateY(90deg);
+    }
+
+    to {
+        opacity: 1;
+        transform: rotateY(0);
+    }
+
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    #decks.deck-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    #decks.deck-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 22px;
+    }
+
+    #decks .deck-action {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   INTERACTIVE PALM CITY GAME BOARD
+========================================= */
+
+.city-heading {
+    margin-bottom: 20px;
+}
+
+.city-heading h2 {
+    font-size: clamp(28px, 5vw, 48px);
+    font-weight: 900;
+    margin: 0;
+}
+
+.city-heading p {
+    color: var(--muted);
+    margin: 8px 0;
+}
+
+
+/* GAME BOARD */
+
+.interactive-board {
+    position: relative;
+
+    width: 100%;
+
+    margin: 20px auto;
+
+    background: white;
+
+    border: 2px solid var(--navy);
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow);
+}
+
+#boardImage {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    margin: 0;
+}
+
+
+/* MAKE PALM CITY FULL WIDTH */
+
+body:has(#city:not([hidden])) main {
+    max-width: 1600px;
+}
+
+
+/* BOARD SPACE OVERLAY */
+
+#boardSpaces {
+    position: absolute;
+
+    inset: 0;
+
+    pointer-events: none;
+}
+
+.board-space {
+    position: absolute;
+
+    width: 3.2%;
+
+    aspect-ratio: 1;
+
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    border: 2px solid transparent;
+}
+
+.board-space.current-space {
+    background: rgba(255, 218, 140, 0.5);
+
+    border: 3px solid #ffffff;
+
+    box-shadow:
+        0 0 0 2px var(--burgundy),
+        0 0 15px rgba(255, 218, 140, 0.9);
+}
+
+
+/* MOVING CHARACTER TOKEN */
+
+.player-token {
+    position: absolute;
+
+    z-index: 20;
+
+    width: 5.5%;
+
+    aspect-ratio: 1;
+
+    transform: translate(-50%, -85%);
+
+    background: white;
+
+    border: 3px solid var(--burgundy);
+
+    border-radius: 50%;
+
+    box-shadow: 3px 4px 0 rgba(0, 0, 0, 0.35);
+
+    transition:
+        left 0.28s ease,
+        top 0.28s ease;
+
+    pointer-events: none;
+}
+
+.player-token img {
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center 30%;
+
+    border-radius: 50%;
+}
+
+.player-token::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: -12px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    border-left: 8px solid transparent;
+
+    border-right: 8px solid transparent;
+
+    border-top: 12px solid var(--burgundy);
+}
+
+
+/* MOVEMENT PANEL */
+
+.movement-panel {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 25px;
+
+    margin: 25px 0;
+
+    background: var(--paper);
+
+    border: 2px solid var(--navy);
+
+    border-radius: 16px;
+
+    box-shadow: var(--shadow);
+}
+
+.movement-location span,
+.dice-controls label {
+    display: block;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.movement-location h2 {
+    margin: 0;
+
+    font-size: clamp(22px, 4vw, 36px);
+
+    color: var(--burgundy);
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+.movement-location p {
+    margin: 8px 0 0;
+
+    font-size: 14px;
+
+    color: var(--muted);
+}
+
+
+/* DICE INPUT */
+
+.dice-input-row {
+    display: flex;
+
+    gap: 10px;
+}
+
+#diceRoll {
+    width: 100px;
+
+    min-width: 0;
+
+    font-size: 24px;
+
+    text-align: center;
+
+    font-weight: 900;
+
+    background: var(--cream);
+}
+
+#movePlayer {
+    flex: 1;
+
+    min-height: 55px;
+
+    background: var(--burgundy);
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 900;
+
+    text-transform: uppercase;
+}
+
+#movePlayer:hover:not(:disabled) {
+    background: var(--burgundy-dark);
+}
+
+
+/* LANDING PANEL */
+
+#landingPanel {
+    margin: 25px 0 40px;
+
+    padding: 25px;
+
+    background: var(--mint);
+
+    border: 2px solid var(--navy);
+
+    border-radius: 16px;
+
+    box-shadow: var(--shadow);
+}
+
+#landingPanel > span {
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+#landingTitle {
+    font-size: clamp(25px, 4vw, 40px);
+
+    text-transform: uppercase;
+
+    margin: 10px 0;
+}
+
+#landingDescription {
+    font-size: 15px;
+}
+
+#landingCard {
+    width: min(100%, 260px);
+
+    margin: 20px auto;
+}
+
+#landingCard .business-card-flip {
+    display: block;
+
+    width: 100%;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    box-shadow: none;
+}
+
+#landingCard .business-card-image {
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+}
+
+#landingActions {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+#landingActions button {
+    min-height: 48px;
+
+    background: var(--navy);
+
+    color: white;
+
+    font-weight: 800;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .movement-panel {
+        grid-template-columns: 1fr;
+
+        padding: 18px;
+    }
+
+    .player-token {
+        width: 7%;
+
+        border-width: 2px;
+    }
+
+    .player-token::after {
+        bottom: -7px;
+
+        border-left-width: 5px;
+
+        border-right-width: 5px;
+
+        border-top-width: 7px;
+    }
+
+    .board-space.current-space {
+        border-width: 1px;
+    }
+
+    #landingPanel {
+        padding: 18px;
+    }
+
+}
+
+/* POLICE CHECK INSTRUCTIONS */
+
+.police-current-heat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px;
+    margin: 20px 0;
+    background: var(--navy);
+    color: white;
+    border-radius: 10px;
+}
+
+.police-current-heat span {
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.police-current-heat strong {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.police-results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.police-caught,
+.police-safe {
+    padding: 20px;
+    border: 1.5px solid var(--navy);
+    border-radius: 10px;
+}
+
+.police-caught {
+    background: #f2c0c0;
+    color: #792342;
+}
+
+.police-safe {
+    background: #d8ead6;
+    color: #28543a;
+}
+
+.police-results strong {
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.police-results p {
+    margin-bottom: 0;
+}
+
+.police-raid-rules {
+    background: var(--burgundy);
+    color: white;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.police-raid-rules h3 {
+    margin-top: 0;
+}
+
+#landingDescription h3 {
+    font-size: 20px;
+    font-weight: 900;
+    margin-top: 25px;
+}
+
+#landingDescription li {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+@media (max-width: 550px) {
+    .police-results {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* INTERACTIVE POLICE CHECK BUTTONS */
+
+#landingActions .police-results {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 10px 0;
+}
+
+#landingActions .police-caught,
+#landingActions .police-safe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 25px 15px;
+    min-height: 160px;
+    border: 2px solid var(--navy);
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#landingActions .police-caught {
+    background: #f2c0c0;
+    color: #792342;
+}
+
+#landingActions .police-safe {
+    background: #d8ead6;
+    color: #28543a;
+}
+
+#landingActions .police-results strong {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+#landingActions .police-results span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#landingActions .police-caught:hover:not(:disabled) {
+    background: #e9a5a5;
+    transform: translateY(-3px);
+}
+
+#landingActions .police-safe:hover:not(:disabled) {
+    background: #bcd9b8;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 550px) {
+
+    #landingActions .police-results {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* POLICE RAID WARNING */
+
+#raidWarning {
+    background: var(--burgundy);
+    color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#raidWarning h3 {
+    font-size: 28px;
+    font-weight: 900;
+    text-align: center;
+    margin: 0 0 8px;
+    color: white;
+}
+
+#raidWarning p {
+    font-size: 14px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 22px;
+    color: white;
+}
+
+.raid-penalties {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.raid-penalty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 18px 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+}
+
+.raid-penalty span {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.raid-penalty strong {
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1.2;
+    color: white;
+}
+
+/* COMPLETE POLICE RAID BUTTON */
+
+#completeRaid {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px 20px;
+
+    background: var(--cream);
+    color: var(--burgundy);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+    box-shadow: none;
+}
+
+#completeRaid:hover {
+    background: var(--yellow);
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   INTEGRATED LANDING CARDS
+========================================= */
+
+#landingCard {
+    width: min(100%, 260px);
+    margin: 25px auto;
+}
+
+#landingCard .interactive-deck {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+}
+
+#landingCard .deck-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 7;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+#landingCard .deck-action {
+    width: 100%;
+    min-height: 48px;
+    padding: 14px 20px;
+
+    background: var(--mint);
+    color: var(--navy);
+
+    border: 2px solid var(--navy);
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 900;
+    text-transform: uppercase;
+
+    cursor: pointer;
+}
+
+#landingCard .deck-action:hover {
+    background: var(--yellow);
+}
+
+#landingCard .complete-action {
+    background: var(--burgundy);
+    color: white;
+}
+
+#landingCard .complete-action:hover {
+    background: var(--burgundy-dark);
+    color: white;
+}
+
+
+/* =========================================
+   INTEGRATED BLACK MARKET
+========================================= */
+
+#landingPanel #blackMarketShop {
+    width: 100%;
+    margin-top: 24px;
+}
+
+#landingPanel #closeMarket {
+    display: block;
+    width: 100%;
+
+    margin-top: 25px;
+    padding: 15px 20px;
+
+    background: var(--navy);
+    color: white;
+
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+#landingPanel #closeMarket:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+
+/* =========================================
+   DASHBOARD SECRET MISSION
+========================================= */
+
+.secret-mission-section {
+    margin: 30px 0;
+    padding: 25px;
+
+    background: var(--paper);
+
+    border: 2px solid var(--burgundy);
+    border-radius: 14px;
+
+    box-shadow: var(--shadow);
+}
+
+.secret-mission-section h2 {
+    margin-top: 0;
+    color: var(--burgundy);
+}
+
+.secret-mission-section button {
+    margin: 5px 8px 5px 0;
+    padding: 14px 20px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.secret-mission-section #secret {
+    margin: 20px 0;
+}
+
+.secret-mission-section #completeMission {
+    background: var(--burgundy);
+    color: white;
+}
+
+.secret-mission-section #completeMission:hover {
+    background: var(--burgundy-dark);
+}
+#districts {
+    display: none !important;
+}
+
+#districtBusinessTitle {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--navy);
+}
+
+/* =========================================
+   MINIMAL CENTERED HEADER
+========================================= */
+
+header.minimal-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    max-width: 1150px;
+
+    margin: 0 auto;
+    padding: 35px 20px 15px;
+
+    gap: 12px;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    text-align: center;
+}
+
+/* Remove decorative graphics */
+
+header.minimal-header::before,
+header.minimal-header::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* PALM CITY */
+
+header.minimal-header span {
+    display: block;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 5px;
+
+    color: var(--navy);
+
+    margin: 0;
+}
+
+/* MAIN TITLE */
+
+header.minimal-header h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 900;
+
+    line-height: 0.95;
+    letter-spacing: -1.5px;
+
+    text-align: center;
+    text-shadow: none;
+
+    color: var(--navy);
+
+    margin: 0;
+    padding: 0;
+}
+
+/* SUBTITLE */
+
+header.minimal-header p {
+    font-size: 13px;
+    font-weight: 500;
+
+    letter-spacing: 0.3px;
+
+    color: var(--navy);
+
+    margin: 2px 0 0;
+}
+
+/* REDUCE UNNECESSARY SPACING */
+
+main {
+    padding-top: 15px;
+}
+
+nav {
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header.minimal-header {
+        padding: 25px 15px 10px;
+        gap: 10px;
+    }
+
+    header.minimal-header h1 {
+        font-size: 36px;
+    }
+
+    header.minimal-header p {
+        font-size: 12px;
+    }
+
+}

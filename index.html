@@ -1,0 +1,420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>It's Just Business</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header class="minimal-header">
+
+    <span>PALM CITY</span>
+
+    <h1>IT'S JUST<br>BUSINESS.</h1>
+
+    <p>Own the city. Build your empire.</p>
+
+</header>
+
+
+    <main>
+
+        
+<section id="setup" class="selection-overlay">
+
+    <div class="selection-window">
+
+        <span class="selection-eyebrow">
+            WELCOME TO PALM CITY
+        </span>
+
+        <h2>CHOOSE YOUR CHARACTER</h2>
+
+
+        <div class="character-carousel">
+
+            <button id="prevCharacter" class="carousel-arrow"
+                aria-label="Previous character">
+                &#10094;
+            </button>
+
+            <div class="character-preview">
+
+                <img id="characterImage" src="" alt="Character card">
+
+            </div>
+
+            <button id="nextCharacter" class="carousel-arrow"
+                aria-label="Next character">
+                &#10095;
+            </button>
+
+        </div>
+
+        <h3 id="characterName"></h3>
+
+        <p id="characterCounter"></p>
+
+        <select id="character" hidden></select>
+
+        <button id="start">
+            ENTER PALM CITY &rarr;
+        </button>
+
+    </div>
+
+</section>
+
+
+        <section id="game" hidden>
+
+            <nav>
+                <button class="active" data-tab="dashboard">Dashboard</button>
+                <button data-tab="city">Palm City</button>
+                <button data-tab="petshop">Pet Shop</button>
+            </nav>
+
+            <!-- PLAYER DASHBOARD -->
+
+            <div id="dashboard" class="tab">
+
+                <div class="player-info">
+                    <h2 id="player"></h2>
+                    <p id="location"></p>
+                </div>
+
+                <div class="player-dashboard">
+
+                    <div class="dashboard-heading">
+                        <h2>IT'S JUST BUSINESS</h2>
+                        <span>PLAYER DASHBOARD</span>
+                    </div>
+
+                    <div class="dashboard-cards">
+
+                        <div class="card-column">
+                            <h3>CHARACTER</h3>
+
+                            <div class="card-slot">
+                                <img id="playerCharacterCard"
+                                     alt="Your character">
+                            </div>
+                        </div>
+
+                        <div class="card-column">
+                            <h3>PET</h3>
+
+                            <div class="card-slot">
+                                <img id="playerPetCard"
+                                     alt="Your pet" hidden>
+
+                                <div id="emptyPet" class="empty-card">
+                                    NO PET<br>OWNED YET
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-column">
+                            <h3>SECRET MISSION</h3>
+
+                            <button id="missionCardButton"
+                                    class="card-slot mission-slot">
+
+                                <img id="playerMissionCard"
+                                     alt="Secret Mission — click to reveal">
+
+                            </button>
+
+                            <p class="card-hint">
+                                Tap to reveal / hide
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- STREET CRED -->
+
+                    <div class="tracker">
+
+                        <div class="tracker-heading">
+                            <h3>STREET CRED</h3>
+
+                            <div class="tracker-controls">
+                                <button id="credMinus">−</button>
+                                <strong id="credValue">0</strong>
+                                <button id="credPlus">+</button>
+                            </div>
+                        </div>
+
+                        <div id="streetTrack" class="street-track"></div>
+
+                    </div>
+
+                    <!-- HEAT LEVEL -->
+
+                    <div class="tracker">
+
+                        <div class="tracker-heading">
+                            <h3>HEAT LEVEL</h3>
+                            <span>5 = POLICE RAID</span>
+                        </div>
+
+                        <div id="heatTrack" class="heat-track"></div>
+
+                    
+                        <div id="raidWarning" class="raid-warning" hidden>
+
+                            <h3>POLICE RAID!</h3>
+
+                            <p>You have reached the maximum Heat Level.</p>
+
+                            <div class="raid-penalties">
+
+                                <div class="raid-penalty">
+                                    <span>CASH</span>
+                                    <strong>−$500</strong>
+                                </div>
+
+                                <div class="raid-penalty">
+                                    <span>STREET CRED</span>
+                                    <strong>−1</strong>
+                                </div>
+
+                                <div class="raid-penalty">
+                                    <span>HEAT LEVEL</span>
+                                    <strong>5 → 2</strong>
+                                </div>
+
+                            </div>
+
+                                <button id="completeRaid">
+                            Complete
+                        </button>
+
+                    </div>
+                    </div>
+
+
+                    <div id="winMessage" class="win-message" hidden>
+                        STREET CRED TARGET REACHED!
+                    </div>
+
+                </div>
+
+                <!-- CASH -->
+
+                <div class="cash-panel">
+
+                    <div class="cash-heading">
+                        <span>AVAILABLE CASH</span>
+                        <strong id="cashTotal">$2,000</strong>
+                    </div>
+
+                    <div id="moneyStacks" class="money-stacks"></div>
+
+                </div>
+  
+
+              <h2>Your Black Market Items</h2>
+                <div id="blackMarketInventory"></div>
+
+                <h2>Your Businesses</h2>
+                <div id="owned"></div>
+
+                <div class="secret-mission-section">
+
+                    <h2>Your Secret Mission</h2>
+
+                    <button id="mission">
+                        Reveal / Hide Mission
+                    </button>
+
+                    <p id="secret" hidden></p>
+
+                    <button id="completeMission">
+                        Complete Mission (+2 Street Cred)
+                    </button>
+
+                </div>
+
+                <h2>Activity</h2>
+                <div id="log"></div>
+
+            </div>
+
+            <!-- PALM CITY -->
+
+          
+<!-- INTERACTIVE PALM CITY -->
+
+<div id="city" class="tab" hidden>
+
+    <div class="city-heading">
+        <h2>EXPLORE PALM CITY</h2>
+        <p>Roll the dice. Own the streets.</p>
+    </div>
+
+    <!-- GAME BOARD -->
+
+    <div class="interactive-board">
+
+        <img
+            id="boardImage"
+            src="assets/boardgame.webp"
+            alt="Palm City Game Board"
+        >
+
+        <div id="boardSpaces"></div>
+
+        <div id="playerToken" class="player-token">
+
+            <img
+                id="tokenImage"
+                alt="Your character"
+            >
+
+        </div>
+
+    </div>
+
+    <!-- MOVEMENT CONTROLS -->
+
+    <div class="movement-panel">
+
+        <div class="movement-location">
+
+            <span>CURRENT LOCATION</span>
+
+            <h2 id="boardLocation">START</h2>
+
+            <p id="movementStatus">
+                Roll your dice to begin.
+            </p>
+
+        </div>
+
+        <div class="dice-controls">
+
+            <label for="diceRoll">
+                ENTER YOUR DICE ROLL
+            </label>
+
+            <div class="dice-input-row">
+
+                <input
+                    id="diceRoll"
+                    type="number"
+                    min="2"
+                    max="12"
+                    step="1"
+                    placeholder="2–12"
+                >
+
+                <button id="movePlayer">
+                    Move Player
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- LANDING INFORMATION -->
+
+    <div id="landingPanel" hidden>
+
+        <span>YOU LANDED ON</span>
+
+        <h2 id="landingTitle"></h2>
+
+        <div id="landingDescription"></div>
+
+        <div id="landingCard"></div>
+
+        <div id="landingActions"></div>
+
+<div id="blackMarketShop" hidden>
+
+    <div class="market-heading">
+
+        <div>
+            <h2>BLACK MARKET</h2>
+            <p>Choose your advantage.</p>
+        </div>
+
+        <div class="market-balance">
+            <span>AVAILABLE CASH</span>
+            <strong id="marketCash">$0</strong>
+        </div>
+
+    </div>
+
+    <div id="blackMarketItems"></div>
+
+    <button id="closeMarket">
+        Leave Black Market
+    </button>
+
+</div>
+
+    </div>
+
+   <!-- CURRENT DISTRICT BUSINESSES -->
+
+
+<div id="districts" hidden></div>
+
+<h2 id="districtBusinessTitle">Southside — Businesses</h2>
+
+<div id="businesses" class="tiles"></div>
+
+</div>
+
+<!-- PET SHOP -->
+
+           <!-- PET SHOP -->
+
+        <div id="petshop" class="tab" hidden>
+
+            <h2>Pet Shop</h2>
+
+            <p>Choose your companion. Every pet has a special ability.</p>
+
+            <div id="currentPet"></div>
+
+            <div id="pets" class="pet-grid"></div>
+
+        </div>
+
+            <button class="reset" id="reset">Reset player</button>
+
+        </section>
+
+    </main>
+
+    <!-- DISTRICT CINEMATIC -->
+
+    <dialog id="intro">
+
+        <button id="close">Skip / continue</button>
+
+        <video id="trailer" playsinline controls hidden></video>
+
+        <div id="cinematic">
+            <small>NOW ENTERING</small>
+            <h2 id="districtTitle"></h2>
+            <p id="districtText"></p>
+        </div>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
